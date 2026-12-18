@@ -16,7 +16,7 @@ A full-stack developer obsessed with making the web feel effortless. Whether I'm
 
 <em>Not someone you know but maybe someone you need.</em>
 
-## Utility
+## Technology Stacks
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -71,6 +71,7 @@ A full-stack developer obsessed with making the web feel effortless. Whether I'm
   ![Vim](https://img.shields.io/badge/Vim-019733?style=flat&logo=vim&logoColor=white)
   ![GNU nano](https://img.shields.io/badge/GNU%20nano-4A90E2?style=flat&logo=gnubash&logoColor=white)
   ![CLion](https://img.shields.io/badge/CLion-000000?style=flat&logo=clion&logoColor=white)
+  ![Orca](https://img.shields.io/badge/Orca-007ACC?style=flat)
   ![Code::Blocks](https://img.shields.io/badge/Code%3A%3ABlocks-2C5AA0?style=flat&logo=cplusplus&logoColor=white)
 
 </details>
